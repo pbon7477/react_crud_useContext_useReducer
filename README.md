@@ -1,12 +1,24 @@
-# React + Vite
+# React CRUD con useContext y useReducer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+https://react-crud-usecontext-usereducer.netlify.app/
 
-Currently, two official plugins are available:
+Este proyecto es un ejemplo de cómo implementar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) en una aplicación React utilizando los hooks `useContext` y `useReducer`. El objetivo principal es demostrar cómo manejar el estado global y la lógica de actualización de datos de manera eficiente en React, sin necesidad de librerías externas como Redux.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Características
 
-## Expanding the ESLint configuration
+- **CRUD completo:** Permite crear, leer, actualizar y eliminar elementos.
+- **Gestión de estado global:** Utiliza `useContext` para compartir el estado entre componentes.
+- **Actualización eficiente:** Implementado con `useReducer` para manejar la lógica de cambios de estado.
+- **Código limpio y modular:** Ideal para aprender y practicar buenas prácticas en React.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Estructura
+
+- La mayor parte del código está escrita en JavaScript.
+- Incluye algunos archivos HTML para la estructura básica.
+
+## Instalación
+
+Clona el repositorio:
+
+```bash
+git clone https://github.com/pbon7477/react_crud_useContext_useReducer.git
