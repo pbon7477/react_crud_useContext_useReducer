@@ -1,5 +1,6 @@
 import Create from './components/Create';
 import Show from './components/Show';
+import ShowProfesores from './components/ShowProfesores';
 
 
 const App = () => {
@@ -8,10 +9,15 @@ const App = () => {
 
 
   return (
-    <div>
-      <Create />
+    <div className="container">
+
+    <div className='row '>
       <Show />
+      <Create />
+      {/* <ShowProfesores /> */}
       
+    </div>
+
     </div>
   )
 }

@@ -1,18 +1,31 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
+import { Contexto } from "../context/Contexto";
+
+
 
 const Create = () => {
   const [nombre, setNombre] = useState("");
   const [edad, setEdad] = useState(0);
 
+
+//TRAEMOS DESDE CONTEXTO EL METODO createStudent
+const {createStudent} = useContext(Contexto);
+
+
   const handlerSubmit = (e) => {
     e.preventDefault();
-    let alumno = {
+    
+    let estudiante = {
+      id: Date.now(),
       nombre: nombre,
       edad: edad,
     };
 
     if (nombre == "" || edad == 0) return;
-    console.log(alumno);
+    
+    //PASAMOS EL ESTUDIANTE
+    createStudent( estudiante );
+
     setNombre("");
     setEdad(0);
   };
@@ -20,9 +33,9 @@ const Create = () => {
   return (
     <>
 
-      <div className="row">
 
-        <div className="col-md-6 mx-auto my-2 p-3">
+
+        <div className="col-12 col-md-6 my-md-2 p-3">
          
           <div className="card">
             <div className="card-header">
@@ -51,7 +64,7 @@ const Create = () => {
 
         </div>
 
-      </div>
+
       
     </>
   );
